@@ -11,7 +11,7 @@ profile:
   image_circular: false
   social: true
   more_info: >
-    <p>Email: ligen [at] g.skku.edu</p>
+    <p>Email: genli [at] hnu.edu.cn</p>
 
 selected_papers: true
 academic_service: true
@@ -28,9 +28,9 @@ latest_posts:
   limit: 3
 ---
 
-李根，拟入职湖南大学人工智能与机器人学院教授、博士生导师、国家级高层次青年人才。致力于构建可靠、高效、以人为本的具身智能系统，使机器人能够在复杂物理环境中实现感知、推理与自主行动。研究方向包括机器人学习、多模态基础模型、高效人工智能及人机交互等。
+李根，湖南大学人工智能与机器人学院教授、博士生导师、国家高层次青年人才。主要从事具身智能与机器人学习研究，致力于构建“可靠、高效、以人为中心“的具身智能系统。研究方向涵盖具身智能、机器人学习、多模态大模型、高效人工智能及人机交互等。
 
-曾任新加坡南洋理工大学担任博士后研究员，合作导师为[杨剑飞](https://marsyang.site/)。博士毕业于英国爱丁堡大学，师从 [Laura Sevilla](https://laurasevilla.me/)，并由 [Timothy Hospedales](https://homepages.inf.ed.ac.uk/thospeda/) 教授共同指导。
+博士毕业于英国爱丁堡大学，师从 [Laura Sevilla](https://laurasevilla.me/) 和 [Timothy Hospedales](https://homepages.inf.ed.ac.uk/thospeda/) 教授。曾任新加坡南洋理工大学博士后研究员，合作导师为[杨剑飞](https://marsyang.site/)。
 
 <div class="research-note" markdown="1">
 

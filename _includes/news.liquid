@@ -9,13 +9,15 @@
     >
       <table class="table table-sm table-borderless">
         {% assign news = site.news | reverse %}
-        {% if include.limit and page.announcements.limit %}
+        {% if include.show_more %}
+          {% assign news_limit = news_size %}
+        {% elsif include.limit and page.announcements.limit %}
           {% assign news_limit = page.announcements.limit %}
         {% else %}
           {% assign news_limit = news_size %}
         {% endif %}
         {% for item in news limit: news_limit %}
-          <tr>
+          <tr data-news-row>
             <th scope="row" style="width: 15%">{{ item.date | date: '%b %Y' }}</th>
             <td>
               {% if item.inline %}
@@ -28,6 +30,73 @@
         {% endfor %}
       </table>
     </div>
+    {% if include.show_more %}
+      <button
+        class="news-show-more-button"
+        type="button"
+        data-label-more="{% if page.lang contains 'zh' %}显示更多{% else %}Show more{% endif %}"
+        data-label-less="{% if page.lang contains 'zh' %}收起{% else %}Show less{% endif %}"
+        aria-expanded="false"
+        hidden
+      >Show more</button>
+      <style>
+        .news .table-responsive > table {
+          margin-bottom: 0.2rem;
+        }
+        .news-show-more-button {
+          margin: 0rem 0 0.75rem;
+          padding: 0.38rem 0.75rem;
+          border: 1px solid var(--global-divider-color);
+          border-radius: 999px;
+          background: var(--global-bg-color);
+          color: var(--global-text-color);
+          cursor: pointer;
+          font-size: 0.82rem;
+          font-weight: 500;
+          line-height: 1.25;
+          transition:
+            color 150ms ease,
+            border-color 150ms ease,
+            background 150ms ease,
+            transform 150ms ease;
+        }
+        .news-show-more-button:hover {
+          border-color: var(--global-theme-color);
+          color: var(--global-theme-color);
+          transform: translateY(-1px);
+        }
+        .news-show-more-button:focus-visible {
+          outline: 2px solid var(--global-theme-color);
+          outline-offset: 2px;
+        }
+      </style>
+      <script>
+        (() => {
+          const table = document.querySelector(".news table");
+          const button = document.querySelector(".news-show-more-button");
+          if (!table || !button) return;
+
+          const rows = Array.from(table.querySelectorAll("[data-news-row]"));
+          const configuredLimit = Number("{{ page.announcements.limit }}");
+          const initialCount = configuredLimit > 0 ? configuredLimit : rows.length;
+          const expandedCount = initialCount * 2;
+          if (rows.length <= initialCount) return;
+
+          let visibleCount = initialCount;
+          rows.forEach((row, index) => { row.hidden = index >= visibleCount; });
+          button.hidden = false;
+
+          button.textContent = button.dataset.labelMore;
+          button.addEventListener("click", () => {
+            const isExpanded = button.getAttribute("aria-expanded") === "true";
+            visibleCount = isExpanded ? initialCount : Math.min(expandedCount, rows.length);
+            rows.forEach((row, index) => { row.hidden = index >= visibleCount; });
+            button.setAttribute("aria-expanded", String(!isExpanded));
+            button.textContent = isExpanded ? button.dataset.labelMore : button.dataset.labelLess;
+          });
+        })();
+      </script>
+    {% endif %}
   {% else %}
     <p>No news so far...</p>
   {% endif %}

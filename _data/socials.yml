@@ -19,7 +19,7 @@ scholar_userid: Rfh4mm0AAAAJ # your Google Scholar ID
 hnu_faculty:
   logo: /assets/img/hnu-logo.png
   title: 教师主页 · Faculty Profile
-  url: "" # Add your Hunan University faculty profile URL here later.
+  url: https://robotics.hnu.edu.cn/info/1176/4210.htm # Add your Hunan University faculty profile URL here later.
 
 xiaohongshu:
   logo: social-icon-xiaohongshu

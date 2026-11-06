@@ -67,7 +67,7 @@ layout: default
       <h2 id="home-news" class="home-section-title" data-language-scroll-anchor>
         {% if is_zh %}动态{% else %}News{% endif %}
       </h2>
-      {% include news.liquid limit=true %}
+      {% include news.liquid limit=true show_more=true %}
     {% endif %}
 
     <!-- Latest posts -->

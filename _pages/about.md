@@ -13,7 +13,7 @@ profile:
   image_circular: false # crops the image to make it circular
   social: true
   more_info: >
-    <p>Email: ligen [at] g.skku.edu</p>
+    <p>Email: genli [at] hnu.edu.cn</p>
 # <p>Westminster Bridge</p>
 # <p>London, 2025</p>
 # <p>555 your office number</p>
@@ -35,7 +35,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a incoming Professor at the [School of AI and Robotics](http://robotics.hnu.edu.cn/), [Hunan University](https://www-en.hnu.edu.cn/).
+I am a Professor at the [School of AI and Robotics](http://robotics.hnu.edu.cn/), [Hunan University](https://www-en.hnu.edu.cn/).
 My research focuses on building <u>reliable, efficient, and human-centered embodied intelligence that can perceive, reason, and act in the physical world</u>.
 I am broadly interested in embodied AI, robot learning, multimodal foundation models, efficient AI, and human-robot interaction.
 
