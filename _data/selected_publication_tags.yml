@@ -63,7 +63,6 @@ papers:
     tags: [wm]
   compassad:
     tags: [perception]
-    show_in_all: false
   evo0:
     tags: [vla, efficient]
     show_in_all: false
