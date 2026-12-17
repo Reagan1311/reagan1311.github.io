@@ -21,6 +21,12 @@ journals: &journal
 robots: &robot
   color: "#00369f"
 
+ml: &ml
+  color: "#1685C5"
+
+# vision: &vision
+#   color: "#009f36"
+
 TPAMI: *journal
 TIP: *journal
 Access: *journal
@@ -33,3 +39,11 @@ RSS: *robot
 ICRA: *robot
 IROS: *robot
 CoRL: *robot
+
+CVPR: *vision
+ICCV: *vision
+ECCV: *vision
+
+ICLR: *ml
+NeurIPS: *ml
+ICML: *ml

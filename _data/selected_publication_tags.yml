@@ -34,7 +34,7 @@ papers:
     show_in_all: false
   la4vla:
     tags: [vla, rm]
-    show_in_all: false
+    show_in_all: true
   give:
     tags: [vla, rm, hri]
     show_in_all: false
@@ -46,7 +46,7 @@ papers:
     show_in_all: false
   gaze2act:
     tags: [vla, rm, hri, humanoid]
-    show_in_all: false
+    show_in_all: true
   feedback-wm:
     tags: [wm, rm]
     show_in_all: false
